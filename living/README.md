@@ -1,0 +1,11 @@
+# Living Academy v2.0 alpha — isolated branch, not approved for release
+Source baseline: public guest commit bce001152bc70549777b296a91a9a9db67c52ce3. Existing public main branch remains unchanged.
+The proposed dashboard at living/index.html is an account-free 2D route into the existing 3D campus and workshops, four new missions and two visibly planned districts. Uses a declarative four-activity engine with discover, create, transfer, and practice completion. No mastery/grade credential or permanent storage. Existing Academy curricula and sign-in untouched.
+Curriculum source anchors (course guide blobs inspected):
+- Grade 1 math 3ad6c1cd20e00bff9cac2cb48fdfc9487f3ff785: Unit 1, 1.NS.A.2.
+- Grade 1 social studies 7e8e7ef342875795b3af815613a1ddaf119e33b0: Unit 1, 1.PC.1.B.a. Practice scenarios not full civics standard mastery.
+- Grade 1 fine arts 8b641ba9557268d1b7bd71b8bc666d1db47d3009: Unit 1, VA:Cr2A.1 and FA.PROC.CREATE. Creation and revision, not taste-based grading or evidence of collaboration.
+- Grade 1 health/PE c7b6295763d8179279042ea76a439a7d68264a6f: Unit 1, FM-G1H.01 and NHES.7. General simulated routine; no clinical or physical performance assessment.
+All guides themselves require academic review. New bilingual missions are original adaptations, not approved conversion of entire courses. Health guidance and Spanish reviewed by developer only; independent educator and language review needed.
+Voice: exact approved public English fixed greeting from Academy manifest SHA256 ff27437054453ebf2075cc3354452d67f9c6daa127b7fcf6cff80cb0962c4f5b; source route api/faculty-voice.mjs confirms script. User-gesture playback, pause on hidden, transcript, Spanish disabled, no generic TTS or provider call. No new voice usage or lesson clips are claimed approved.
+Release gates: exact secure Academy authentication and guardian authorization; hosted cross-family and two-device save/recovery; privacy/retention and independent backup; educator review and mastery evidence requirements (delayed/transfer evidence); safeguarding and independent AppSec; physical phone/Chromebook and accessibility validation. No production accounts, API calls, analytics, free text, persistent browser storage or private RC3 code.

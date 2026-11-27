@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; media-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><title>Ellie’s Terminal Trails</title><script defer src="/ellies-futureminds-world-guest/preferences.js"></script>
+<style>
+:root{--bg:#fff6fa;--card:#fff;--ink:#2a2330;--mute:#74697e;--pink:#ff5fa2;--pink2:#ffe3ef;--line:#f2d5e3;--term:#1b1424;--tink:#ece4f5;--g:#6ee7c8;--b:#8ab4ff;--r:#ff8a9b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#150f1b;--card:#211a2b;--ink:#f3ecf8;--mute:#a99bb8;--pink2:#3b2238;--line:#382b43;--term:#0c0910;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#150f1b;--card:#211a2b;--ink:#f3ecf8;--mute:#a99bb8;--pink2:#3b2238;--line:#382b43;--term:#0c0910;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:14px 14px 28px}
+h1{font-size:20px;margin:0 0 10px;letter-spacing:-.01em}
+h1 span{color:var(--pink)}
+.top{display:flex;gap:10px;align-items:flex-start}
+#ell{width:84px;flex:none;transform-origin:50% 90%}
+#ell.hop{animation:hop .6s}
+@keyframes hop{30%{transform:translateY(-12px) rotate(-5deg)}60%{transform:translateY(0) rotate(3deg)}}
+.bub{position:relative;background:var(--card);border:2px solid var(--pink);border-radius:16px;padding:10px 13px;flex:1;min-height:70px;font-size:15px}
+.bub:before{content:"";position:absolute;left:-9px;top:22px;border:8px solid transparent;border-right-color:var(--pink);border-left:0}
+code{background:var(--pink2);color:var(--pink);padding:1px 6px;border-radius:6px;font:600 .92em ui-monospace,Menlo,Consolas,monospace}
+nav{display:flex;gap:8px;margin:14px 0 8px;overflow-x:auto}
+nav button{flex:1 0 auto;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:8px 12px;font:600 13px inherit;cursor:pointer;white-space:nowrap}
+nav button.on{border-color:var(--pink);background:var(--pink2)}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin-bottom:10px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pink),#ffb347);transition:width .4s}
+.term{background:var(--term);color:var(--tink);border-radius:14px;padding:12px;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;height:44vh;min-height:250px;overflow:auto;border:1px solid var(--line)}
+.l{white-space:pre-wrap;word-break:break-word}
+.p{color:var(--g)}.d{color:var(--b);font-weight:700}.e{color:var(--r)}.m{color:#888}
+mark{background:#ffd166;color:#222;border-radius:3px}
+.row{display:flex;gap:6px;align-items:center}
+.row span{color:var(--g);white-space:nowrap}
+input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:var(--tink);font:inherit;caret-color:var(--pink)}
+.go{border:0;background:var(--pink);color:#fff;border-radius:8px;padding:4px 10px;font-weight:700;cursor:pointer}
+.chips{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;align-items:center}
+.chips button{border:2px dashed var(--pink);background:transparent;color:var(--pink);border-radius:999px;padding:8px 14px;font:700 14px ui-monospace,Menlo,monospace;cursor:pointer}
+.chips .nx{background:var(--pink);color:#fff;border-style:solid}
+.chips small{color:var(--mute)}
+.hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.hd h1{margin:0}.tg{border:2px solid var(--line);background:var(--card);border-radius:10px;padding:4px 9px;font-size:16px;cursor:pointer;opacity:.5;margin-left:6px}.tg.on{opacity:1;border-color:var(--pink)}
+.cut{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:rgba(27,20,36,.84);color:#fff;z-index:8;animation:cut 2.2s forwards;pointer-events:none;text-align:center;padding:20px}.cut b{font-size:28px;color:#ff5fa2}@keyframes cut{0%{opacity:0}15%,80%{opacity:1}100%{opacity:0}}
+footer{margin-top:16px;color:var(--mute);font-size:12px;text-align:center}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style><link rel="stylesheet" href="/ellies-futureminds-world-guest/universe.css"><script defer src="/ellies-futureminds-world-guest/universe-nav.js"></script></head><body><main><aside class="guest-notice" role="note"><strong>Guest experience / Demostración para familias</strong> · Explore with a parent or educator. No account, personal information, tracking code, or permanent saves. Work is temporary and disappears when you leave or reload this page. / Sin cuenta ni datos personales. Los cambios se pierden al salir o recargar.</aside><p><a href="/ellies-futureminds-world-guest/#mission">🚀 About Mission Luna / Misión Luna</a></p>
+<p><a href="../index.html">← Back to campus</a> · <a href="/ellies-futureminds-world-guest/#about" id="hq">Preview information</a> · Isolated practice preview</p><button id="retry" hidden>Retry pending save</button><button id="recover" hidden>Recover pending work as a new version</button><p id="saveStatus" role="status">Opening guest activity…</p><p style="font-size:13px">Use fictional files only. Approved Ellie narration is not available in this preview. Practice progress is temporary, in this page only.</p><div class="hd"><h1>🐘 Ellie’s <span>Terminal Trails</span></h1><span><button id="bs" class="tg" aria-label="Sound effects">🔊</button><button id="bv" class="tg" disabled aria-label="Approved Ellie voice unavailable">🔇</button></span></div>
+<div class="top">
+<svg id="ell" viewBox="0 0 100 100" aria-label="Ellie the elephant"><circle cx="20" cy="52" r="19" fill="#b9acca"/><circle cx="80" cy="52" r="19" fill="#b9acca"/><circle cx="20" cy="52" r="10" fill="#ffc2dc"/><circle cx="80" cy="52" r="10" fill="#ffc2dc"/><circle cx="50" cy="54" r="30" fill="#cfc4dd"/><path d="M45 66q-1 24-15 25" stroke="#cfc4dd" stroke-width="13" fill="none" stroke-linecap="round"/><ellipse cx="35" cy="26" rx="12" ry="9" fill="#ff5fa2"/><ellipse cx="50" cy="20" rx="13" ry="10" fill="#ff5fa2"/><ellipse cx="65" cy="26" rx="12" ry="9" fill="#ff5fa2"/><circle cx="40" cy="50" r="3.4" fill="#2a2330"/><circle cx="60" cy="50" r="3.4" fill="#2a2330"/><circle cx="33" cy="58" r="4" fill="#ffb3d1" opacity=".8"/><circle cx="67" cy="58" r="4" fill="#ffb3d1" opacity=".8"/></svg>
+<div class="bub" id="say" aria-live="polite"></div></div>
+<nav id="tabs" aria-label="Learning trails"></nav>
+<div class="bar"><i id="bar"></i></div>
+<section class="term" id="term"><div id="O"></div><div class="row"><span id="ps"></span><input disabled id="inp" readonly maxlength="512" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Guided practice command; choose the suggested command"><button disabled class="go" id="go" aria-label="Run">▶</button></div></section>
+<div class="chips" id="chips"></div>
+<footer>A simulated practice terminal: no real shell or network commands. Use ↑ ↓ to reuse old commands (history is held only during this session).</footer>
+</main>
+<script src="/ellies-futureminds-world-guest/client.js"></script><script src="/ellies-futureminds-world-guest/outbox.js"></script><script src="/ellies-futureminds-world-guest/lab/trails.js"></script></body></html>

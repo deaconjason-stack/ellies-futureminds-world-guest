@@ -1,5 +1,5 @@
 {
-  "version": "2.1",
+  "version": "2.2",
   "purpose": "Fixed contextual narration audition scripts. NOT APPROVED FOR PLAYBACK. No learner data or free text.",
   "existingGreeting": {
     "language": "en",
@@ -726,6 +726,173 @@
       "approval": "pending",
       "asset": null,
       "sha256": null
+    },
+    {
+      "id": "fraction-grid-discover-en",
+      "language": "en",
+      "stage": "discover",
+      "mission": "fraction-grid",
+      "text": "Ten equal parts make a whole. Three tenths is 3/10 or 0.3. Shade equal parts to model a decimal.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "fraction-grid-create-en",
+      "language": "en",
+      "stage": "create",
+      "mission": "fraction-grid",
+      "text": "Activate 0.3 of the ten equal solar panels.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "fraction-grid-transfer-en",
+      "language": "en",
+      "stage": "transfer",
+      "mission": "fraction-grid",
+      "text": "Activate 7/10 of the solar panels.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "fraction-grid-hint-en",
+      "language": "en",
+      "stage": "hint",
+      "mission": "fraction-grid",
+      "text": "Each panel is one tenth of the whole.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "fraction-grid-discover-es",
+      "language": "es",
+      "stage": "discover",
+      "mission": "fraction-grid",
+      "text": "Diez partes iguales forman un entero. Tres décimos son 3/10 o 0,3. Colorea partes iguales para representar un decimal.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "fraction-grid-create-es",
+      "language": "es",
+      "stage": "create",
+      "mission": "fraction-grid",
+      "text": "Activa 0,3 de los diez paneles solares iguales.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "fraction-grid-transfer-es",
+      "language": "es",
+      "stage": "transfer",
+      "mission": "fraction-grid",
+      "text": "Activa 7/10 de los paneles solares.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "fraction-grid-hint-es",
+      "language": "es",
+      "stage": "hint",
+      "mission": "fraction-grid",
+      "text": "Cada panel es un décimo del entero.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "binary-switches-discover-en",
+      "language": "en",
+      "stage": "discover",
+      "mission": "binary-switches",
+      "text": "Each switch is a bit: off is 0, on is 1. Four positions represent 8, 4, 2 and 1. Add the weights of on switches to represent a number.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "binary-switches-create-en",
+      "language": "en",
+      "stage": "create",
+      "mission": "binary-switches",
+      "text": "Set the switches to represent 6.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "binary-switches-transfer-en",
+      "language": "en",
+      "stage": "transfer",
+      "mission": "binary-switches",
+      "text": "Transmit a new number: 9.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "binary-switches-hint-en",
+      "language": "en",
+      "stage": "hint",
+      "mission": "binary-switches",
+      "text": "Add the values of the switches that are on.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "binary-switches-discover-es",
+      "language": "es",
+      "stage": "discover",
+      "mission": "binary-switches",
+      "text": "Cada interruptor es un bit: apagado es 0, encendido es 1. Las cuatro posiciones representan 8, 4, 2 y 1. Suma los valores de los interruptores encendidos.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "binary-switches-create-es",
+      "language": "es",
+      "stage": "create",
+      "mission": "binary-switches",
+      "text": "Configura los interruptores para representar 6.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "binary-switches-transfer-es",
+      "language": "es",
+      "stage": "transfer",
+      "mission": "binary-switches",
+      "text": "Transmite un nuevo número: 9.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "binary-switches-hint-es",
+      "language": "es",
+      "stage": "hint",
+      "mission": "binary-switches",
+      "text": "Suma los valores de los interruptores encendidos.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
     }
+  ],
+  "note": "Standard-level fixed scripts only. Adaptive text stays text-only. New contextual recordings not approved; no synthesis performed.",
+  "firstAudition": [
+    "story-sequence-discover-en",
+    "story-sequence-discover-es",
+    "story-sequence-create-en",
+    "story-sequence-create-es"
   ]
 }

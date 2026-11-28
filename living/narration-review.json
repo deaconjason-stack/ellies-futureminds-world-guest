@@ -1,0 +1,731 @@
+{
+  "version": "2.1",
+  "purpose": "Fixed contextual narration audition scripts. NOT APPROVED FOR PLAYBACK. No learner data or free text.",
+  "existingGreeting": {
+    "language": "en",
+    "sha256": "ff27437054453ebf2075cc3354452d67f9c6daa127b7fcf6cff80cb0962c4f5b",
+    "scope": "Existing approved greeting only"
+  },
+  "recordings": [
+    {
+      "id": "math-count-discover-en",
+      "language": "en",
+      "stage": "discover",
+      "mission": "math-count",
+      "text": "One numeral tells how many objects are in a group. Touch one box for each item you need.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "math-count-create-en",
+      "language": "en",
+      "stage": "create",
+      "mission": "math-count",
+      "text": "Select exactly 7 crates for your rover.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "math-count-transfer-en",
+      "language": "en",
+      "stage": "transfer",
+      "mission": "math-count",
+      "text": "New mission: select exactly 4 crates.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "math-count-hint-en",
+      "language": "en",
+      "stage": "hint",
+      "mission": "math-count",
+      "text": "Count each selected crate once, starting at one.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "math-count-discover-es",
+      "language": "es",
+      "stage": "discover",
+      "mission": "math-count",
+      "text": "Un número indica cuántos objetos hay en un grupo. Toca una caja por cada objeto que necesitas.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "math-count-create-es",
+      "language": "es",
+      "stage": "create",
+      "mission": "math-count",
+      "text": "Selecciona exactamente 7 cajas para tu vehículo.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "math-count-transfer-es",
+      "language": "es",
+      "stage": "transfer",
+      "mission": "math-count",
+      "text": "Nueva misión: selecciona exactamente 4 cajas.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "math-count-hint-es",
+      "language": "es",
+      "stage": "hint",
+      "mission": "math-count",
+      "text": "Cuenta cada caja seleccionada una vez, desde uno.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "civic-rules-discover-en",
+      "language": "en",
+      "stage": "discover",
+      "mission": "civic-rules",
+      "text": "Community rules can help people share spaces fairly and safely. We can ask why a rule exists.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "civic-rules-create-en",
+      "language": "en",
+      "stage": "create",
+      "mission": "civic-rules",
+      "text": "Two children want to cross a busy street. Which town rule helps them?",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "civic-rules-transfer-en",
+      "language": "en",
+      "stage": "transfer",
+      "mission": "civic-rules",
+      "text": "Why do we take turns on a shared playground?",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "civic-rules-hint-en",
+      "language": "en",
+      "stage": "hint",
+      "mission": "civic-rules",
+      "text": "Look for a rule that protects everyone rather than excluding someone.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "civic-rules-discover-es",
+      "language": "es",
+      "stage": "discover",
+      "mission": "civic-rules",
+      "text": "Las reglas comunitarias ayudan a compartir espacios de forma justa y segura. Podemos preguntar por qué existen.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "civic-rules-create-es",
+      "language": "es",
+      "stage": "create",
+      "mission": "civic-rules",
+      "text": "Dos niños quieren cruzar una calle transitada. ¿Qué regla les ayuda?",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "civic-rules-transfer-es",
+      "language": "es",
+      "stage": "transfer",
+      "mission": "civic-rules",
+      "text": "¿Por qué esperamos turnos en un parque compartido?",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "civic-rules-hint-es",
+      "language": "es",
+      "stage": "hint",
+      "mission": "civic-rules",
+      "text": "Busca una regla que proteja a todos sin excluir a nadie.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "art-mosaic-discover-en",
+      "language": "en",
+      "stage": "discover",
+      "mission": "art-mosaic",
+      "text": "Artists try materials and change their work as they explore ideas. There is no single correct picture.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "art-mosaic-create-en",
+      "language": "en",
+      "stage": "create",
+      "mission": "art-mosaic",
+      "text": "Make a mosaic with at least 4 colored squares and two colors. Choose any design.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "art-mosaic-transfer-en",
+      "language": "en",
+      "stage": "transfer",
+      "mission": "art-mosaic",
+      "text": "Revise your mosaic by changing at least one square. Keep at least four colored squares and two colors.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "art-mosaic-hint-en",
+      "language": "en",
+      "stage": "hint",
+      "mission": "art-mosaic",
+      "text": "Choose a color, then tap a square. Try another color when you are ready.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "art-mosaic-discover-es",
+      "language": "es",
+      "stage": "discover",
+      "mission": "art-mosaic",
+      "text": "Los artistas prueban materiales y modifican su trabajo mientras exploran ideas. No hay una sola imagen correcta.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "art-mosaic-create-es",
+      "language": "es",
+      "stage": "create",
+      "mission": "art-mosaic",
+      "text": "Crea un mosaico con al menos 4 cuadros y dos colores. Elige cualquier diseño.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "art-mosaic-transfer-es",
+      "language": "es",
+      "stage": "transfer",
+      "mission": "art-mosaic",
+      "text": "Revisa tu mosaico cambiando al menos un cuadro. Mantén cuatro cuadros y dos colores.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "art-mosaic-hint-es",
+      "language": "es",
+      "stage": "hint",
+      "mission": "art-mosaic",
+      "text": "Elige un color y toca un cuadro. Prueba otro color cuando estés listo.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "health-routine-discover-en",
+      "language": "en",
+      "stage": "discover",
+      "mission": "health-routine",
+      "text": "Wet your hands, use soap, scrub all surfaces for at least 20 seconds, rinse, and dry. This is a practice model, not a health assessment.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "health-routine-create-en",
+      "language": "en",
+      "stage": "create",
+      "mission": "health-routine",
+      "text": "Tap each step in order to help Pip prepare for lunch.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "health-routine-transfer-en",
+      "language": "en",
+      "stage": "transfer",
+      "mission": "health-routine",
+      "text": "Pip just finished playing outside. What should he do before eating?",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "health-routine-hint-en",
+      "language": "en",
+      "stage": "hint",
+      "mission": "health-routine",
+      "text": "Water comes first, and drying comes last.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "health-routine-discover-es",
+      "language": "es",
+      "stage": "discover",
+      "mission": "health-routine",
+      "text": "Moja las manos, usa jabón, frota todas las superficies durante al menos 20 segundos, enjuaga y seca. Es un modelo de práctica, no una evaluación de salud.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "health-routine-create-es",
+      "language": "es",
+      "stage": "create",
+      "mission": "health-routine",
+      "text": "Toca cada paso en orden para preparar a Pip para el almuerzo.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "health-routine-transfer-es",
+      "language": "es",
+      "stage": "transfer",
+      "mission": "health-routine",
+      "text": "Pip acaba de jugar afuera. ¿Qué debe hacer antes de comer?",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "health-routine-hint-es",
+      "language": "es",
+      "stage": "hint",
+      "mission": "health-routine",
+      "text": "El agua va primero y secar va al final.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "story-sequence-discover-en",
+      "language": "en",
+      "stage": "discover",
+      "mission": "story-sequence",
+      "text": "Pip found a seed. He planted it in a pot. He watered it. Later, a little sprout appeared. A story has events that happen in an order.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "story-sequence-create-en",
+      "language": "en",
+      "stage": "create",
+      "mission": "story-sequence",
+      "text": "Put Pip’s story cards in order.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "story-sequence-transfer-en",
+      "language": "en",
+      "stage": "transfer",
+      "mission": "story-sequence",
+      "text": "New story: Ana found a book, read it, then returned it. What did Ana do after finding the book?",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "story-sequence-hint-en",
+      "language": "en",
+      "stage": "hint",
+      "mission": "story-sequence",
+      "text": "Think about what happened first, before the seed was planted.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "story-sequence-discover-es",
+      "language": "es",
+      "stage": "discover",
+      "mission": "story-sequence",
+      "text": "Pip encontró una semilla. La plantó en una maceta. La regó. Después apareció un brote. Los sucesos de un cuento ocurren en un orden.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "story-sequence-create-es",
+      "language": "es",
+      "stage": "create",
+      "mission": "story-sequence",
+      "text": "Ordena las tarjetas del cuento de Pip.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "story-sequence-transfer-es",
+      "language": "es",
+      "stage": "transfer",
+      "mission": "story-sequence",
+      "text": "Nuevo cuento: Ana encontró un libro, lo leyó y luego lo devolvió. ¿Qué hizo después de encontrarlo?",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "story-sequence-hint-es",
+      "language": "es",
+      "stage": "hint",
+      "mission": "story-sequence",
+      "text": "Piensa en lo que ocurrió primero, antes de plantar la semilla.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "spanish-greetings-discover-en",
+      "language": "en",
+      "stage": "discover",
+      "mission": "spanish-greetings",
+      "text": "Hola means hello. Gracias means thank you. Por favor means please. Different communities may greet people in different ways.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "spanish-greetings-create-en",
+      "language": "en",
+      "stage": "create",
+      "mission": "spanish-greetings",
+      "text": "Match each greeting to its English meaning.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "spanish-greetings-transfer-en",
+      "language": "en",
+      "stage": "transfer",
+      "mission": "spanish-greetings",
+      "text": "A fictional shopkeeper hands Pip a book. Which Spanish expression thanks the shopkeeper?",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "spanish-greetings-hint-en",
+      "language": "en",
+      "stage": "hint",
+      "mission": "spanish-greetings",
+      "text": "Start with Hola, a way to say hello.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "spanish-greetings-discover-es",
+      "language": "es",
+      "stage": "discover",
+      "mission": "spanish-greetings",
+      "text": "Hola es un saludo. Gracias expresa agradecimiento. Por favor acompaña una petición cortés. Los saludos pueden variar entre comunidades.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "spanish-greetings-create-es",
+      "language": "es",
+      "stage": "create",
+      "mission": "spanish-greetings",
+      "text": "Relaciona cada expresión con su significado en inglés.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "spanish-greetings-transfer-es",
+      "language": "es",
+      "stage": "transfer",
+      "mission": "spanish-greetings",
+      "text": "Una persona en una tienda le entrega un libro a Pip. ¿Qué expresión agradece el gesto?",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "spanish-greetings-hint-es",
+      "language": "es",
+      "stage": "hint",
+      "mission": "spanish-greetings",
+      "text": "Empieza con Hola, una forma de saludar.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "matter-lab-discover-en",
+      "language": "en",
+      "stage": "discover",
+      "mission": "matter-lab",
+      "text": "Salt can remain in water after its grains become invisible. In an ideal closed-system model, total mass stays the same. Dots are symbols, not photographs of atoms. Clear water is not necessarily safe to drink. Never taste experiment materials.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "matter-lab-create-en",
+      "language": "en",
+      "stage": "create",
+      "mission": "matter-lab",
+      "text": "Stir the virtual closed container and choose the conclusion supported by the model.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "matter-lab-transfer-en",
+      "language": "en",
+      "stage": "transfer",
+      "mission": "matter-lab",
+      "text": "In a different fictional trial, mass reads 186.5 g before and 186.5 g after mixing. What can this model support?",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "matter-lab-hint-en",
+      "language": "en",
+      "stage": "hint",
+      "mission": "matter-lab",
+      "text": "Compare the before and after mass readings.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "matter-lab-discover-es",
+      "language": "es",
+      "stage": "discover",
+      "mission": "matter-lab",
+      "text": "La sal puede permanecer en el agua aunque sus granos ya no se vean. En un modelo ideal de sistema cerrado, la masa total no cambia. Los puntos son símbolos, no fotos de átomos. El agua clara no es necesariamente potable. No pruebes materiales de experimentos.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "matter-lab-create-es",
+      "language": "es",
+      "stage": "create",
+      "mission": "matter-lab",
+      "text": "Mezcla el recipiente virtual cerrado y elige la conclusión que apoya el modelo.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "matter-lab-transfer-es",
+      "language": "es",
+      "stage": "transfer",
+      "mission": "matter-lab",
+      "text": "En otro ensayo ficticio, la masa es 186,5 g antes y después de mezclar. ¿Qué apoya este modelo?",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "matter-lab-hint-es",
+      "language": "es",
+      "stage": "hint",
+      "mission": "matter-lab",
+      "text": "Compara las masas antes y después.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "place-value-discover-en",
+      "language": "en",
+      "stage": "discover",
+      "mission": "place-value",
+      "text": "Ten ones make one ten. A number such as 24 has two tens and four ones.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "place-value-create-en",
+      "language": "en",
+      "stage": "create",
+      "mission": "place-value",
+      "text": "Build 24 using tens and ones.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "place-value-transfer-en",
+      "language": "en",
+      "stage": "transfer",
+      "mission": "place-value",
+      "text": "New delivery: build 36.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "place-value-hint-en",
+      "language": "en",
+      "stage": "hint",
+      "mission": "place-value",
+      "text": "Use two bundles of ten and count the remaining ones.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "place-value-discover-es",
+      "language": "es",
+      "stage": "discover",
+      "mission": "place-value",
+      "text": "Diez unidades forman una decena. El número 24 tiene dos decenas y cuatro unidades.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "place-value-create-es",
+      "language": "es",
+      "stage": "create",
+      "mission": "place-value",
+      "text": "Construye 24 con decenas y unidades.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "place-value-transfer-es",
+      "language": "es",
+      "stage": "transfer",
+      "mission": "place-value",
+      "text": "Nueva entrega: construye 36.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "place-value-hint-es",
+      "language": "es",
+      "stage": "hint",
+      "mission": "place-value",
+      "text": "Usa dos grupos de diez y cuenta las unidades restantes.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "device-choice-discover-en",
+      "language": "en",
+      "stage": "discover",
+      "mission": "device-choice",
+      "text": "Different programs help us do different jobs. A drawing program helps make pictures; a writing program helps make text.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "device-choice-create-en",
+      "language": "en",
+      "stage": "create",
+      "mission": "device-choice",
+      "text": "Pip wants to draw a map. Which tool fits the job?",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "device-choice-transfer-en",
+      "language": "en",
+      "stage": "transfer",
+      "mission": "device-choice",
+      "text": "Pip wants to write a short story. Which program should he choose?",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "device-choice-hint-en",
+      "language": "en",
+      "stage": "hint",
+      "mission": "device-choice",
+      "text": "Choose a tool made for pictures.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "device-choice-discover-es",
+      "language": "es",
+      "stage": "discover",
+      "mission": "device-choice",
+      "text": "Distintos programas ayudan con distintas tareas. Un programa de dibujo crea imágenes; uno de escritura crea textos.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "device-choice-create-es",
+      "language": "es",
+      "stage": "create",
+      "mission": "device-choice",
+      "text": "Pip quiere dibujar un mapa. ¿Qué herramienta sirve?",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "device-choice-transfer-es",
+      "language": "es",
+      "stage": "transfer",
+      "mission": "device-choice",
+      "text": "Pip quiere escribir un cuento corto. ¿Qué programa debe elegir?",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "device-choice-hint-es",
+      "language": "es",
+      "stage": "hint",
+      "mission": "device-choice",
+      "text": "Elige una herramienta para crear imágenes.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+'use strict';
+// Local educational simulation. No hardware control, network or permanent storage.
+const Invention=(()=>{
+ const types={block:{color:'#4f92be',w:1,d:1},beam:{color:'#d8a34d',w:2,d:1},wheel:{color:'#465363',w:1,d:1},panel:{color:'#66ac85',w:1,d:1}};
+ const commands=['forward','left','right','sample'];
+ function start(){return {parts:[],next:1,history:[],robot:{parts:[],program:[],x:0,z:0,heading:0,pc:0,samples:0,status:'ready'},trials:[]};}
+ function cells(p){const t=types[p.type];if(!t)return [];const w=p.angle%180===0?t.w:t.d,d=p.angle%180===0?t.d:t.w;return Array.from({length:w*d},(_,i)=>[p.x+i%w,p.z+Math.floor(i/w),p.y]);}
+ function valid(parts){const seen=new Set();if(parts.length>50)return false;for(const p of parts){if(!Object.hasOwn(types,p.type)||![p.x,p.y,p.z,p.angle].every(Number.isInteger)||![0,90,180,270].includes(p.angle))return false;for(const [x,z,y] of cells(p)){const k=[x,z,y].join(',');if(x<0||x>4||z<0||z>4||y<0||y>2||seen.has(k))return false;seen.add(k);}}for(const p of parts)for(const [x,z,y] of cells(p))if(y>0&&!seen.has([x,z,y-1].join(',')))return false;return true;}
+ function edit(s,action,payload){let p=s.parts.map(p=>({...p}));if(action==='undo'){if(!s.history.length)return false;s.parts=s.history.pop();return true;}if(action==='add'){p.push({...payload,id:s.next});}else if(action==='remove'){p=p.filter(q=>q.id!==payload.id);if(p.length===s.parts.length)return false;}else if(action==='move'){let i=p.findIndex(q=>q.id===payload.id);if(i<0)return false;p[i]={...p[i],x:payload.x,y:payload.y,z:payload.z,angle:payload.angle};}else return false;if(!valid(p))return false;s.history.push(s.parts.map(q=>({...q})));if(s.history.length>100)s.history.shift();s.parts=p;if(action==='add')s.next++;return true;}
+ function resetRobot(r){Object.assign(r,{x:0,z:0,heading:0,pc:0,samples:0,status:'ready'});}
+ function fit(r,part){if(!['chassis','motor','battery','sensor'].includes(part)||r.parts.includes(part))return false;r.parts.push(part);resetRobot(r);return true;}
+ function addCommand(r,cmd){if(!commands.includes(cmd)||r.program.length>=32)return false;r.program.push(cmd);resetRobot(r);return true;}
+ function step(r){if(!['ready','running'].includes(r.status))return false;if(!['chassis','motor','battery'].every(p=>r.parts.includes(p))){r.status='missing';return false;}if(r.pc>=r.program.length){r.status='finished';return false;}const cmd=r.program[r.pc++];r.status='running';if(cmd==='left')r.heading=(r.heading+3)%4;else if(cmd==='right')r.heading=(r.heading+1)%4;else if(cmd==='forward'){const [dx,dz]=[[1,0],[0,1],[-1,0],[0,-1]][r.heading],x=r.x+dx,z=r.z+dz;if(x<0||x>4||z<0||z>4||(x===2&&z===1)){r.status='blocked';return false;}r.x=x;r.z=z;}else if(cmd==='sample'){if(!r.parts.includes('sensor')){r.status='missingSensor';return false;}r.samples++;}if(r.pc===r.program.length)r.status='finished';return true;}
+ function measure(s,v,r,closed){if(![1.5,3,6,9].includes(v)||![100,200,300,600].includes(r)||typeof closed!=='boolean'||s.trials.length>=30)return null;const current=closed?v/r:0;const t={voltage:v,resistance:r,closed,currentMa:current*1000,powerMw:current*current*r*1000};s.trials.push(t);return t;}
+ return {types,commands,start,cells,valid,edit,fit,addCommand,resetRobot,step,measure};
+})();if(typeof module!=='undefined')module.exports=Invention;

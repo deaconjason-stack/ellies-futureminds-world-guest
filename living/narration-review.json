@@ -1,5 +1,5 @@
 {
-  "version": "2.3",
+  "version": "2.4",
   "purpose": "Fixed contextual narration audition scripts. NOT APPROVED FOR PLAYBACK. No learner data or free text.",
   "existingGreeting": {
     "language": "en",
@@ -1126,9 +1126,169 @@
       "approval": "pending",
       "asset": null,
       "sha256": null
+    },
+    {
+      "id": "array-workshop-discover-en",
+      "language": "en",
+      "stage": "discover",
+      "mission": "array-workshop",
+      "text": "Three groups of four objects contain twelve objects. Multiplication describes equal groups: 3 × 4 = 12.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "array-workshop-create-en",
+      "language": "en",
+      "stage": "create",
+      "mission": "array-workshop",
+      "text": "Select the total number of parts needed for three robots with four wheels each.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "array-workshop-transfer-en",
+      "language": "en",
+      "stage": "transfer",
+      "mission": "array-workshop",
+      "text": "Now choose the total for five robots with three parts each.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "array-workshop-hint-en",
+      "language": "en",
+      "stage": "hint",
+      "mission": "array-workshop",
+      "text": "Add four three times.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "array-workshop-discover-es",
+      "language": "es",
+      "stage": "discover",
+      "mission": "array-workshop",
+      "text": "Tres grupos de cuatro objetos contienen doce objetos. La multiplicación describe grupos iguales: 3 × 4 = 12.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "array-workshop-create-es",
+      "language": "es",
+      "stage": "create",
+      "mission": "array-workshop",
+      "text": "Selecciona la cantidad total de piezas para tres robots con cuatro ruedas cada uno.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "array-workshop-transfer-es",
+      "language": "es",
+      "stage": "transfer",
+      "mission": "array-workshop",
+      "text": "Ahora elige el total para cinco robots con tres piezas cada uno.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "array-workshop-hint-es",
+      "language": "es",
+      "stage": "hint",
+      "mission": "array-workshop",
+      "text": "Suma cuatro tres veces.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "machine-flow-discover-en",
+      "language": "en",
+      "stage": "discover",
+      "mission": "machine-flow",
+      "text": "A machine can receive input, process instructions and produce output. A robot uses these steps when responding to a button.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "machine-flow-create-en",
+      "language": "en",
+      "stage": "create",
+      "mission": "machine-flow",
+      "text": "Put the robot signal in order.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "machine-flow-transfer-en",
+      "language": "en",
+      "stage": "transfer",
+      "mission": "machine-flow",
+      "text": "Order the steps for a drawing program.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "machine-flow-hint-en",
+      "language": "en",
+      "stage": "hint",
+      "mission": "machine-flow",
+      "text": "Start with the input.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "machine-flow-discover-es",
+      "language": "es",
+      "stage": "discover",
+      "mission": "machine-flow",
+      "text": "Una máquina puede recibir una entrada, procesar instrucciones y producir una salida. Un robot usa estos pasos al responder a un botón.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "machine-flow-create-es",
+      "language": "es",
+      "stage": "create",
+      "mission": "machine-flow",
+      "text": "Ordena la señal del robot.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "machine-flow-transfer-es",
+      "language": "es",
+      "stage": "transfer",
+      "mission": "machine-flow",
+      "text": "Ordena los pasos de un programa de dibujo.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "machine-flow-hint-es",
+      "language": "es",
+      "stage": "hint",
+      "mission": "machine-flow",
+      "text": "Empieza con la entrada.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
     }
   ],
-  "note": "Standard-level fixed scripts only. No new audio approval or synthesis. Existing approved English greeting unchanged.",
+  "note": "Fixed scripts only. No new approved recordings or synthesis.",
   "firstAudition": [
     "story-sequence-discover-en",
     "story-sequence-discover-es",

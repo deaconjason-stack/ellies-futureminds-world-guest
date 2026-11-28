@@ -67,9 +67,10 @@ if(room&&WorldCore.equipment[room]&&!assembly){
  if(t==='wind'){box(x,.98,z,.06,.66,.06,'#e7eee8');box(x,1.64,z,.33,.065,.08,'#f4f5f0');box(x,1.49,z,.065,.34,.08,'#f4f5f0');}
  if(t==='battery')box(x,.98,z,.34,.25,.32,'#478b76');
  if(t==='depot'){box(x,1.01,z,.36,.21,.30,'#c89249');box(x,1.22,z,.27,.07,.26,'#d5e8e8');}
- if(t!=='empty'&&!connected)box(x-.17,.99,z+.17,.10,.10,.10,'#c0804e');if(invention.city.tripIndex>=0&&r.route.path[invention.city.tripIndex]===i){box(x,1.00,z,.33,.18,.23,'#e7ac46');box(x,1.18,z,.24,.11,.19,'#b8dbe8');for(const dx of [-.11,.11])box(x+dx,.98,z,.08,.10,.27,'#34444b');if(invention.city.vehicle?.code?.startsWith('1-'))box(x,1.29,z,.075,.10,.075,'#71bd91');}
+ if(t!=='empty'&&!connected)box(x-.17,.99,z+.17,.10,.10,.10,'#c0804e');if(!invention.city.motion&&invention.city.tripIndex>=0&&r.route.path[invention.city.tripIndex]===i){box(x,1.00,z,.33,.18,.23,'#e7ac46');box(x,1.18,z,.24,.11,.19,'#b8dbe8');for(const dx of [-.11,.11])box(x+dx,.98,z,.08,.10,.27,'#34444b');if(invention.city.vehicle?.code?.startsWith('1-'))box(x,1.29,z,.075,.10,.075,'#71bd91');}
  }
  }
+ if(invention?.city?.motion){const m=invention.city.motion,x=(m.x-3)*.52,z=1.45-m.z*.52;box(x,1,z,.33,.18,.23,'#e7ac46');box(x,1.18,z,.24,.11,.19,'#b8dbe8');for(const dx of [-.11,.11])box(x+dx,.98,z,.08,.10,.27,'#34444b');if(invention.city.vehicle?.code?.startsWith('1-'))box(x,1.29,z,.075,.10,.075,'#71bd91');}
  if(invention?.interior){
  const t=invention.interior.type;
  box(0,0,0,2.4,.75,1.5,'#a38d70');box(0,.75,0,2.5,.10,1.6,'#d8c7aa');

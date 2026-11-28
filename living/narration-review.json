@@ -1,5 +1,5 @@
 {
-  "version": "2.2",
+  "version": "2.3",
   "purpose": "Fixed contextual narration audition scripts. NOT APPROVED FOR PLAYBACK. No learner data or free text.",
   "existingGreeting": {
     "language": "en",
@@ -886,9 +886,249 @@
       "approval": "pending",
       "asset": null,
       "sha256": null
+    },
+    {
+      "id": "sentence-builder-discover-en",
+      "language": "en",
+      "stage": "discover",
+      "mission": "sentence-builder",
+      "text": "A sentence expresses a complete thought. In this example, start with a capital letter, tell who does something, and end with punctuation.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "sentence-builder-create-en",
+      "language": "en",
+      "stage": "create",
+      "mission": "sentence-builder",
+      "text": "Arrange these word cards to tell what Pip does.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "sentence-builder-transfer-en",
+      "language": "en",
+      "stage": "transfer",
+      "mission": "sentence-builder",
+      "text": "Build a new sentence about Ana.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "sentence-builder-hint-en",
+      "language": "en",
+      "stage": "hint",
+      "mission": "sentence-builder",
+      "text": "Start with Pip, then say what Pip does.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "sentence-builder-discover-es",
+      "language": "es",
+      "stage": "discover",
+      "mission": "sentence-builder",
+      "text": "Una oración expresa una idea completa. En este ejemplo, empieza con mayúscula, indica quién hace algo y termina con un signo de puntuación.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "sentence-builder-create-es",
+      "language": "es",
+      "stage": "create",
+      "mission": "sentence-builder",
+      "text": "Ordena las tarjetas para decir qué hace Pip.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "sentence-builder-transfer-es",
+      "language": "es",
+      "stage": "transfer",
+      "mission": "sentence-builder",
+      "text": "Construye otra oración sobre Ana.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "sentence-builder-hint-es",
+      "language": "es",
+      "stage": "hint",
+      "mission": "sentence-builder",
+      "text": "Empieza con Pip y luego di qué hace.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "story-maker-discover-en",
+      "language": "en",
+      "stage": "discover",
+      "mission": "story-maker",
+      "text": "Stories can begin with a character, show something the character does, and finish with an ending. Different choices make different stories.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "story-maker-create-en",
+      "language": "en",
+      "stage": "create",
+      "mission": "story-maker",
+      "text": "Choose a beginning, action and ending to make your own mini-story.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "story-maker-transfer-en",
+      "language": "en",
+      "stage": "transfer",
+      "mission": "story-maker",
+      "text": "Create another version by changing at least one of your choices.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "story-maker-hint-en",
+      "language": "en",
+      "stage": "hint",
+      "mission": "story-maker",
+      "text": "Choose one card in each of the three rows. There is no single correct story.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "story-maker-discover-es",
+      "language": "es",
+      "stage": "discover",
+      "mission": "story-maker",
+      "text": "Los cuentos pueden comenzar con un personaje, mostrar lo que hace y terminar con un final. Distintas elecciones crean distintos cuentos.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "story-maker-create-es",
+      "language": "es",
+      "stage": "create",
+      "mission": "story-maker",
+      "text": "Elige un inicio, una acción y un final para crear tu minicuento.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "story-maker-transfer-es",
+      "language": "es",
+      "stage": "transfer",
+      "mission": "story-maker",
+      "text": "Crea otra versión cambiando al menos una elección.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "story-maker-hint-es",
+      "language": "es",
+      "stage": "hint",
+      "mission": "story-maker",
+      "text": "Elige una tarjeta en cada fila. No hay un único cuento correcto.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "hundred-bundles-discover-en",
+      "language": "en",
+      "stage": "discover",
+      "mission": "hundred-bundles",
+      "text": "Ten tens make a hundred. The number 243 has two hundreds, four tens and three ones.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "hundred-bundles-create-en",
+      "language": "en",
+      "stage": "create",
+      "mission": "hundred-bundles",
+      "text": "Build 243 with hundreds, tens and ones.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "hundred-bundles-transfer-en",
+      "language": "en",
+      "stage": "transfer",
+      "mission": "hundred-bundles",
+      "text": "New delivery: build 516.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "hundred-bundles-hint-en",
+      "language": "en",
+      "stage": "hint",
+      "mission": "hundred-bundles",
+      "text": "Use two hundreds, then add tens and ones.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "hundred-bundles-discover-es",
+      "language": "es",
+      "stage": "discover",
+      "mission": "hundred-bundles",
+      "text": "Diez decenas forman una centena. El número 243 tiene dos centenas, cuatro decenas y tres unidades.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "hundred-bundles-create-es",
+      "language": "es",
+      "stage": "create",
+      "mission": "hundred-bundles",
+      "text": "Construye 243 con centenas, decenas y unidades.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "hundred-bundles-transfer-es",
+      "language": "es",
+      "stage": "transfer",
+      "mission": "hundred-bundles",
+      "text": "Nueva entrega: construye 516.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "hundred-bundles-hint-es",
+      "language": "es",
+      "stage": "hint",
+      "mission": "hundred-bundles",
+      "text": "Usa dos centenas y añade decenas y unidades.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
     }
   ],
-  "note": "Standard-level fixed scripts only. Adaptive text stays text-only. New contextual recordings not approved; no synthesis performed.",
+  "note": "Standard-level fixed scripts only. No new audio approval or synthesis. Existing approved English greeting unchanged.",
   "firstAudition": [
     "story-sequence-discover-en",
     "story-sequence-discover-es",

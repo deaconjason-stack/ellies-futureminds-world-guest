@@ -1,0 +1,86 @@
+{
+  "status": "script candidates only; no recording approved",
+  "scope": "fixed lab prompts; no personal data or dynamic speech",
+  "records": [
+    {
+      "id": "renewable-welcome-en",
+      "language": "en",
+      "text": "Welcome, inventor! Design a renewable energy station. Test it. Improve it. Exhibit your invention.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "renewable-welcome-es",
+      "language": "es",
+      "text": "¡Bienvenido, inventor! Diseña una estación renovable. Pruébala. Mejora. Exhibe tu invento.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "renewable-goal-en",
+      "language": "en",
+      "text": "Your goal is to meet at least ninety percent of the fictional campus energy demand within thirty imaginary credits.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "renewable-goal-es",
+      "language": "es",
+      "text": "Tu meta es cubrir al menos el noventa por ciento de la demanda energética ficticia del campus con treinta créditos imaginarios.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "renewable-inspect-en",
+      "language": "en",
+      "text": "Compare shortages and surplus. Try changing one component.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "renewable-inspect-es",
+      "language": "es",
+      "text": "Compara déficits y excesos. Cambia un componente.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "renewable-success-en",
+      "language": "en",
+      "text": "Your model meets both targets! Try another weather scenario.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "renewable-success-es",
+      "language": "es",
+      "text": "¡Tu modelo alcanza ambas metas! Prueba otro clima.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "renewable-exhibit-en",
+      "language": "en",
+      "text": "You can add a tested design to your private exhibition. It is visible only in this open page and disappears when you leave.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    },
+    {
+      "id": "renewable-exhibit-es",
+      "language": "es",
+      "text": "Puedes añadir un diseño probado a tu exposición privada. Solo es visible en esta página abierta y desaparece al salir.",
+      "approval": "pending",
+      "asset": null,
+      "sha256": null
+    }
+  ]
+}
